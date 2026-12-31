@@ -10,7 +10,7 @@ def write(name,f,out,st):
     for d,r,x in reversed(out):
         day=D.datetime.combine(st+D.timedelta(days=d),D.time(9)); link=x['l']+'?utm_source=pinterest&utm_medium=social&utm_content='+x['id']+(f'-{r+1}' if r else '')
         it+=f"<item><title>{X(x['t'])}</title><link>{X(link)}</link><guid isPermaLink=\"false\">{X(x['id'])}-{r+1}</guid><pubDate>{day:%a, %d %b %Y %H:%M:%S} +0300</pubDate><description>{X(x['d'])}</description><enclosure url=\"{X(x['i'])}\" length=\"0\" type=\"image/jpeg\"/></item>\n"
-    open(H+name+'.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{X("لوّن كيدز: "+f["board"])}</title><link>https://lawwinkids.com/</link><description>{X(f["board"])}</description><language>ar</language><lastBuildDate>{now:%a, %d %b %Y %H:%M:%S} +0300</lastBuildDate>\n{it}</channel></rss>\n'); print(name,len(out))
+    open(H+name+'.xml','w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{X(("Lawwin Kids: " if name.startswith("us-") else "لوّن كيدز: ")+f["board"])}</title><link>https://lawwinkids.com/</link><description>{X(f["board"])}</description><language>{"en" if name.startswith("us-") else "ar"}</language><lastBuildDate>{now:%a, %d %b %Y %H:%M:%S} +0300</lastBuildDate>\n{it}</channel></rss>\n'); print(name,len(out))
 for name,f in json.load(open(H+'pins.json'))['feeds'].items():
     if 'on' in f['items'][0]:   # every item has its own day; again after 364 days
         S=[(D.date.fromisoformat(x['on'])+D.timedelta(days=364*r),r,x) for x in f['items'] for r in range(5)]; S=sorted((s for s in S if s[0]<=today),key=lambda s:(s[0],s[2]['id']))[-40:]; st=D.date.fromisoformat(f['start'])
