@@ -1,0 +1,13 @@
+name: indexnow
+on:
+  workflow_dispatch:
+  push:
+    paths: ["bahth/sitemap.xml", ".github/workflows/indexnow.yml"]
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: sleep 150
+      - run: python3 bahth/indexnow.py
