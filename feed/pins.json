@@ -27,13 +27,6 @@
 "id": "ramadan-coloring-pages-1"
 },
 {
-"t": "فانوس حارتنا: رمضان في 30 يوماً",
-"i": "https://cdn.rmz.gg/products/images/a5c478d8d9d7d791c3af3f94a072603320147e7b.jpg",
-"d": "لكل يوم من رمضان رسمة كبيرة للتلوين مع سطر من القصة، ثم لعبة. 80 صفحة، من 4 إلى 10 سنوات. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
-"l": "https://lawwinkids.com/product/ar-ramadan-fanous",
-"id": "b-ar-ramadan-fanous"
-},
-{
 "t": "رسمة بقرة للتلوين للأطفال الصغار",
 "i": "https://cdn.rmz.gg/content-images/fc0d2750a2fc703615798045a05be146d07433a841730c50d3095a8534f21b91.jpg",
 "d": "بقرة، وخروف، وحصان، ونحل، مع صوت كل حيوان. من لوّن كيدز.",
@@ -326,6 +319,13 @@
 "d": "حوت، ودلفين، وقرش، وسلحفاة، وأخطبوط، مرتبة حسب العمر. من لوّن كيدز.",
 "l": "https://lawwinkids.com/blog/sea-animals-coloring-pages",
 "id": "sea-animals-coloring-pages-3"
+},
+{
+"t": "فانوس حارتنا: رمضان في 30 يوماً",
+"i": "https://cdn.rmz.gg/products/images/a5c478d8d9d7d791c3af3f94a072603320147e7b.jpg",
+"d": "لكل يوم من رمضان رسمة كبيرة للتلوين مع سطر من القصة، ثم لعبة. 80 صفحة، من 4 إلى 10 سنوات. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-ramadan-fanous",
+"id": "b-ar-ramadan-fanous"
 },
 {
 "t": "رسمة عربة قمرية ورائد فضاء على القمر للتلوين",
@@ -2337,6 +2337,13 @@
 "id": "b-ar-jadwal-darb-bilhiyal"
 },
 {
+"t": "مطوية إنجليزي عن الألوان من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/64887cdc9675f05b62d365400e6a42f5037f39530d4b11b5b7202eb45b09240f.jpg",
+"d": "الأيام، والألوان، والوقت، والقواعد، مع جملة لكل موضوع. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/english-foldables-for-school",
+"id": "english-foldables-for-school-1"
+},
+{
 "t": "القدرات العامة: كمي ولفظي",
 "i": "https://cdn.rmz.gg/products/images/59afcedc5daaf5ffee24d512b9f155db9fe373c0.jpg",
 "d": "46 درساً في الكمي واللفظي، و1000 سؤال مع الحل، و4 اختبارات تدريبية، وخطة 4 أسابيع. 225 صفحة. كتاب تدريب مستقل. كتاب PDF يصلك فوراً بعد الدفع، بـ30 ريالاً.",
@@ -2681,6 +2688,237 @@
 }
 ]
 },
+"stories": {
+"board": "قصص وقراءة من 8 إلى 14",
+"start": "2026-12-30",
+"per_day": 0.5,
+"items": [
+{
+"t": "ولد بمعطف بني يجلس أمام كتاب مفتوح نُزعت صفحته الأخيرة",
+"i": "https://cdn.rmz.gg/content-images/2876d70518fce6ed347832ddcdf872a72ab1b6a015fd65ec884c25973d54b1a7.jpg",
+"d": "31 كتاباً بلا صفحة أخيرة. اقرأ أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/detective-story-for-kids-arabic",
+"id": "detective-story-for-kids-arabic-1"
+},
+{
+"t": "نورة ببدلة فضاء برتقالية وبجانبها الروبوت زر للتلوين",
+"i": "https://cdn.rmz.gg/content-images/f3bd8c93fd5d3fade368a4c7c675d1a89c4c315baf9b8abc60939c3ffa2d7d02.jpg",
+"d": "منارة فضاء انطفأت، وروبوت لا يكذب. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/science-fiction-story-for-kids-arabic",
+"id": "science-fiction-story-for-kids-arabic-1"
+},
+{
+"t": "قضية المكتبة الصامتة ولص الصفحة الأخيرة",
+"i": "https://cdn.rmz.gg/products/images/7da66c94f629c0b09c92a4741400d74a73632f4b.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-silent-library",
+"id": "b-ar-silent-library"
+},
+{
+"t": "هدهد كبير للتلوين بين ولد وبنت أمام الجبال",
+"i": "https://cdn.rmz.gg/content-images/b704a26f7254b6ec64b1ea5b1f952cc38d1cf62fbf02ecea00d8c412df6be081.jpg",
+"d": "رسالة على ساق هدهد، وواد لا يراه أحد. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/adventure-story-for-kids-arabic",
+"id": "adventure-story-for-kids-arabic-1"
+},
+{
+"t": "لمى بمريلة صفراء وبجانبها دراجة ومظلة للتلوين",
+"i": "https://cdn.rmz.gg/content-images/2008ff0de9bb31f1c01d063dfddbd976e4e03cf8732c94a7344d603780c3c559.jpg",
+"d": "فشلت 41 مرة، ثم كتبت: 42. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-not-giving-up-for-kids",
+"id": "story-about-not-giving-up-for-kids-1"
+},
+{
+"t": "حارس الغابة البيضاء والذئبة ذات العين الزرقاء",
+"i": "https://cdn.rmz.gg/products/images/78354bfb06fb4592f7f59bc30d1c4110f9a7a2e5.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-white-forest",
+"id": "b-ar-white-forest"
+},
+{
+"t": "سامي حافي القدمين على الرصيف وأمامه كرة كبيرة للتلوين",
+"i": "https://cdn.rmz.gg/content-images/456eee8f26b93ef0ebf7dfe9fcbb3729e3b68bacd594e2be7d6a74342478b1c6.jpg",
+"d": "ملعب فوق السطح، وجار لا يحب الضجيج. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-teamwork-for-kids",
+"id": "story-about-teamwork-for-kids-1"
+},
+{
+"t": "سالم في السوق وبجانبه ناقة للتلوين",
+"i": "https://cdn.rmz.gg/content-images/7d25e836264532f433f040040f12b58438dfcfeed92ccba11455fecbaffdf1e1.jpg",
+"d": "صندوق مغلق ومئة يوم في الصحراء. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-keeping-a-trust-for-kids",
+"id": "story-about-keeping-a-trust-for-kids-1"
+},
+{
+"t": "محطة النجم الأخير والروبوت الذي لا يكذب",
+"i": "https://cdn.rmz.gg/products/images/37b6ea5bc74dfff2a0daa075d7d66500914a9efd.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-last-star-station",
+"id": "b-ar-last-star-station"
+},
+{
+"t": "آدم أمام كوخ في الثلج وبجانبه بومة للتلوين",
+"i": "https://cdn.rmz.gg/content-images/4073b6ffa87762dc5a0b3a14ead762b81024544bd795341d52e9826bc97d8b4a.jpg",
+"d": "ولد ضاع في الضباب، وذئبة تنتظره. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-courage-for-kids",
+"id": "story-about-courage-for-kids-1"
+},
+{
+"t": "جود وجدتها أمام قدر كبير منقوش للتلوين",
+"i": "https://cdn.rmz.gg/content-images/0ecc3bafae5f80f5b145a30e76364cecf8944d6762961936ad8d9216a72b553f.jpg",
+"d": "احترق الدفتر وبقي نصف سطر. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-grandmother-for-kids",
+"id": "story-about-grandmother-for-kids-1"
+},
+{
+"t": "صدى الجبل الأزرق والوادي الذي لا يظهر",
+"i": "https://cdn.rmz.gg/products/images/9fa7ec5af6c6f2201c92a71774714a04eb6570c2.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-blue-mountain",
+"id": "b-ar-blue-mountain"
+},
+{
+"t": "سراج ينظر إلى مصباح شارع كبير للتلوين تحت سماء رمادية",
+"i": "https://cdn.rmz.gg/content-images/c37a944b374a2a36d51b9823e9a4441de1a92e2f20e95b0962f4525d867286d3.jpg",
+"d": "جرس بدل الصباح، ثم ورقة دافئة. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/fantasy-story-for-kids-arabic",
+"id": "fantasy-story-for-kids-arabic-1"
+},
+{
+"t": "ياسر يغطي وجهه وبجانبه الروبوت طيّب وصندوق قطع للتلوين",
+"i": "https://cdn.rmz.gg/content-images/3352a7a96e1a66ecf1593b7aa7cd28ec126b58f380afd35d6383f9a57d1e5343.jpg",
+"d": "روبوت سريع يخسر لأنه يتوقف ليساعد. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-kindness-for-kids",
+"id": "story-about-kindness-for-kids-1"
+},
+{
+"t": "القافلة الأخيرة والصندوق الذي لا يُفتح",
+"i": "https://cdn.rmz.gg/products/images/ffdd610527373008e7160dc8ab1f732b5df202fe.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-last-caravan",
+"id": "b-ar-last-caravan"
+},
+{
+"t": "يوسف وسلمى في المكتبة ليلاً وبينهما قط أبيض للتلوين",
+"i": "https://cdn.rmz.gg/content-images/91b99def5d6a310bed86a1c96dc584543a7cd33cbad55e07ac2f1a6b55aadb1a.jpg",
+"d": "31 كتاباً بلا صفحة أخيرة. اقرأ أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/detective-story-for-kids-arabic",
+"id": "detective-story-for-kids-arabic-2"
+},
+{
+"t": "نورة تقرأ دليل الصيانة أمام بلورة المنارة",
+"i": "https://cdn.rmz.gg/content-images/575056de6a130c2d68e79f8702618c7a479d82ca97ea23b29c985f0796fffd4b.jpg",
+"d": "منارة فضاء انطفأت، وروبوت لا يكذب. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/science-fiction-story-for-kids-arabic",
+"id": "science-fiction-story-for-kids-arabic-2"
+},
+{
+"t": "فريق السطح ومباراة الدقيقة الأخيرة",
+"i": "https://cdn.rmz.gg/products/images/e713240064bfd06349e104489aa492146d81a771.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-rooftop-team",
+"id": "b-ar-rooftop-team"
+},
+{
+"t": "وعل للتلوين على حافة الجبل وخلفه ولد وبنت",
+"i": "https://cdn.rmz.gg/content-images/e3fbf95a0dd5ac6b80174d0c7d1c6fcb8042ddec35a1d471e9dd4cfa2aaaaff8.jpg",
+"d": "رسالة على ساق هدهد، وواد لا يراه أحد. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/adventure-story-for-kids-arabic",
+"id": "adventure-story-for-kids-arabic-2"
+},
+{
+"t": "لمى وأخوها أمام كومة قطع قديمة في ساحة الخردة",
+"i": "https://cdn.rmz.gg/content-images/9302c677829d95c705e7af2eb27082eaa07b9d9df46df590572692d050860a52.jpg",
+"d": "فشلت 41 مرة، ثم كتبت: 42. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-not-giving-up-for-kids",
+"id": "story-about-not-giving-up-for-kids-2"
+},
+{
+"t": "الصقر النائم ومدينة تحت الرمل",
+"i": "https://cdn.rmz.gg/products/images/9bfaac03df69bc4a5c4338bbd3f2079fd70cd468.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-falcon-book",
+"id": "b-ar-falcon-book"
+},
+{
+"t": "سامي والعم حسن أمام خزانة الكؤوس",
+"i": "https://cdn.rmz.gg/content-images/eff4aeb2e04d309db7b80167471fbed4972d5d3f4cf3e0ae1cd19cdc8eccdc2d.jpg",
+"d": "ملعب فوق السطح، وجار لا يحب الضجيج. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-teamwork-for-kids",
+"id": "story-about-teamwork-for-kids-2"
+},
+{
+"t": "ميسون تقرأ آثار الرمل وسالم يقف بجانبها",
+"i": "https://cdn.rmz.gg/content-images/ba35d82c97e2cf2b510b1f0cb4021cbf586e983ec1e72c255d794d27d9ce6088.jpg",
+"d": "صندوق مغلق ومئة يوم في الصحراء. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-keeping-a-trust-for-kids",
+"id": "story-about-keeping-a-trust-for-kids-2"
+},
+{
+"t": "مطبخ جدّتي السري والوصفة ذات المكوّن الناقص",
+"i": "https://cdn.rmz.gg/products/images/e4223d1d0da4ee00f380a0736ae117f4c285fd89.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-secret-kitchen",
+"id": "b-ar-secret-kitchen"
+},
+{
+"t": "آدم أمام ذئبة بيضاء للتلوين تحت سماء بنفسجية",
+"i": "https://cdn.rmz.gg/content-images/202651856a586334fb54235ce2077237b0c8222e7fbfd1005cf364f22e198c58.jpg",
+"d": "ولد ضاع في الضباب، وذئبة تنتظره. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-courage-for-kids",
+"id": "story-about-courage-for-kids-2"
+},
+{
+"t": "جود وبدر يزنان التوابل على طاولة المطبخ",
+"i": "https://cdn.rmz.gg/content-images/15f3ebf9c257c4849acd433bbfec88a7a0cd3bbcb7245cfad220d48144851e9b.jpg",
+"d": "احترق الدفتر وبقي نصف سطر. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-grandmother-for-kids",
+"id": "story-about-grandmother-for-kids-2"
+},
+{
+"t": "خريطة المدّ ومنارة الغوّاصين",
+"i": "https://cdn.rmz.gg/products/images/a7616ebc0984083eab518b386217e55cbccd8f4c.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-tide-map",
+"id": "b-ar-tide-map"
+},
+{
+"t": "الجرس الكبير للتلوين وحوله سراج ورواء والست نجاة",
+"i": "https://cdn.rmz.gg/content-images/69ff717059ac8f598b36ec40c7977d465287486a7e917e283ab2cb3b4dfbde2b.jpg",
+"d": "جرس بدل الصباح، ثم ورقة دافئة. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/fantasy-story-for-kids-arabic",
+"id": "fantasy-story-for-kids-arabic-2"
+},
+{
+"t": "طيّب يتدرب على منحدر ومعه ياسر وحنين",
+"i": "https://cdn.rmz.gg/content-images/427459b801f00fd51af4d54e23b091dfef79b612a269ca1beac63573a23346e7.jpg",
+"d": "روبوت سريع يخسر لأنه يتوقف ليساعد. أول أربعة مشاهد. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/story-about-kindness-for-kids",
+"id": "story-about-kindness-for-kids-2"
+},
+{
+"t": "المدينة التي نسيت الشمس وأطول خيط في العالم",
+"i": "https://cdn.rmz.gg/products/images/2d6d809af66522cbceeb505f9b68c19e7db3d0f0.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-the-city-that-forgot-the-sun",
+"id": "b-ar-the-city-that-forgot-the-sun"
+},
+{
+"t": "الروبوت الذي يخسر دائماً وبطولة الآلات الكبرى",
+"i": "https://cdn.rmz.gg/products/images/1d7250906d973bc10a14019815d6fd3e2cace524.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-the-robot-who-always-lost",
+"id": "b-ar-the-robot-who-always-lost"
+},
+{
+"t": "مخترعة الحيّ وآلة الرياح رقم مئة",
+"i": "https://cdn.rmz.gg/products/images/fe1130395bbef96102b3c32c48ed9d9b6803913d.jpg",
+"d": "قصة ملونة كاملة بالعربية لعمر 10 إلى 14 سنة، بمشاهد مرسومة كبيرة. كتاب PDF يصلك فوراً بعد الدفع، بـ13 ريالاً.",
+"l": "https://lawwinkids.com/product/ar-young-inventor",
+"id": "b-ar-young-inventor"
+}
+]
+},
 "matwiya": {
 "board": "مطويات مدرسية",
 "start": "2026-12-31",
@@ -2708,6 +2946,13 @@
 "id": "m-permission"
 },
 {
+"t": "مطوية علوم عن دورة الماء في الطبيعة من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/3c8b20dfba4c425f331f9fe19530ff63619d381978fa97e02a0dc213da625f5d.jpg",
+"d": "كل موضوع مع تعريفه في سطر، وماذا تكتب في كل وجه. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/science-foldables-primary",
+"id": "science-foldables-primary-1"
+},
+{
 "t": "مطوية المضلعات: رياضيات، ابتدائي",
 "i": "https://cdn.rmz.gg/products/images/e409bb3e630792dc691b16c77b707a8cfe107574.jpg",
 "d": "المضلع شكل مغلق أضلاعه قطع مستقيمة. مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
@@ -2727,6 +2972,13 @@
 "d": "كلمة season معناها فصل. مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
 "l": "https://lawwinkids.com/product/matwiya-xenseasons",
 "id": "m-xenseasons"
+},
+{
+"t": "مطوية لغتي عن التاء المربوطة والمفتوحة من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/2ae546da6b1a7451beac5290312dd52d1c3a1180370b9657e8bb1609cc90cfbb.jpg",
+"d": "القاعدة في سطر مع مثال: النحو، والإملاء، والكتابة. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/arabic-language-foldables",
+"id": "arabic-language-foldables-1"
 },
 {
 "t": "مطوية القط العسيري: تربية فنية، ابتدائي",
@@ -2750,6 +3002,13 @@
 "id": "m-astronaut"
 },
 {
+"t": "مطوية رياضيات عن الكسور من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/b9fad95ad6794762702d33be8ab59d280c5ebae126d3ba6390b72f80a3968c08.jpg",
+"d": "مثال لكل موضوع: الكسور، والضرب، والأشكال، والقياس. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/math-foldables",
+"id": "math-foldables-1"
+},
+{
 "t": "مطوية الحقوق والواجبات: دراسات اجتماعية، متوسط",
 "i": "https://cdn.rmz.gg/products/images/24356433f8ce751d987f25933b846d2294aa3ebe.jpg",
 "d": "الحق شيء يستحقه الإنسان ويحميه النظام، والواجب عمل مطلوب منه. مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
@@ -2769,6 +3028,13 @@
 "d": "مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
 "l": "https://lawwinkids.com/product/matwiya-friday",
 "id": "m-friday"
+},
+{
+"t": "مطوية دراسات إسلامية عن الوضوء من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/9ebc97a297868ccbf1cd84896a4ddf4d42cea77efc9857ea9599e7982113190d.jpg",
+"d": "العقيدة، والوضوء والصلاة، والآداب، والقصص، والسيرة. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/islamic-studies-foldables",
+"id": "islamic-studies-foldables-1"
 },
 {
 "t": "مطوية النسبة والتناسب: رياضيات، متوسط",
@@ -2792,6 +3058,13 @@
 "id": "m-eye"
 },
 {
+"t": "مطوية اجتماعيات عن مناطق المملكة من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/6ca779715dea933ca53590ea00fce3450b31e2d355a0db41d61e26113b526169.jpg",
+"d": "مناطق المملكة، والتاريخ، والتراث، والخرائط والقارات. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/social-studies-foldables",
+"id": "social-studies-foldables-1"
+},
+{
 "t": "مطوية آداب الحوار: مهارات حياتية ورقمية، ابتدائي",
 "i": "https://cdn.rmz.gg/products/images/343564488fc2e2724d23352aa22af26068c2deeb.jpg",
 "d": "الحوار كلام بين اثنين أو أكثر، يشرح كل واحد رأيه ويستمع إلى غيره. مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
@@ -2811,6 +3084,13 @@
 "d": "كان قوم إبراهيم عليه السلام يعبدون الأصنام، فدعاهم إلى عبادة الله وحده، وكسر أصنامهم ليعلموا أنها لا تنفع ولا تضر. مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
 "l": "https://lawwinkids.com/product/matwiya-zibrahim",
 "id": "m-zibrahim"
+},
+{
+"t": "مطوية مهارات حياتية عن الغذاء الصحي من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/e620dae523948766a27faff5ed2cd8ec1f4cd88737586a76b0b189ca3ddf208c.jpg",
+"d": "السلامة، والصحة، والأخلاق، والمذاكرة، والحاسب. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/life-skills-foldables",
+"id": "life-skills-foldables-1"
 },
 {
 "t": "مطوية التقويم أيام وأشهر: رياضيات، ابتدائي",
@@ -2834,6 +3114,13 @@
 "id": "m-traderoutes"
 },
 {
+"t": "مطوية إنجليزي عن الألوان من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/64887cdc9675f05b62d365400e6a42f5037f39530d4b11b5b7202eb45b09240f.jpg",
+"d": "الأيام، والألوان، والوقت، والقواعد، مع جملة لكل موضوع. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/english-foldables-for-school",
+"id": "english-foldables-for-school-1"
+},
+{
 "t": "مطوية الشمس: علوم، ابتدائي",
 "i": "https://cdn.rmz.gg/products/images/7469285fbca3d773980d9b298155055ed2174d0f.jpg",
 "d": "الشمس نجم كبير جدًا من الغازات الحارة. مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
@@ -2853,6 +3140,13 @@
 "d": "وقعت غزوة بدر في 17 رمضان من السنة الثانية للهجرة، عند آبار بدر جنوب غرب المدينة. مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
 "l": "https://lawwinkids.com/product/matwiya-badr",
 "id": "m-badr"
+},
+{
+"t": "مطوية تربية فنية عن فن السدو من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/84ff60642afdf364fd83f3c76f1e356eef2ae6cfd331ec897728fda50da4ce8b.jpg",
+"d": "الألوان، والرسم، والزخرفة، والسدو والقط العسيري. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/art-foldables-for-school",
+"id": "art-foldables-for-school-1"
 },
 {
 "t": "مطوية كيف أحل المسألة؟: رياضيات، ابتدائي",
@@ -2876,6 +3170,13 @@
 "id": "m-ysearch"
 },
 {
+"t": "مطوية عن يوم التأسيس من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/0a5e4629dfb49fa539d0b29287dd8eda9798244a86be3cbadbeb14a10167c009.jpg",
+"d": "جدول بالتاريخ، وسطر عن كل مناسبة، ومطوية لكل واحدة. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/school-occasions-foldables",
+"id": "school-occasions-foldables-1"
+},
+{
 "t": "مطوية الماء سر الحياة: علوم، ابتدائي",
 "i": "https://cdn.rmz.gg/products/images/bb48d43cb942812b5ac294a790a1b32f5666e99b.jpg",
 "d": "قال الله: وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ. مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
@@ -2895,6 +3196,13 @@
 "d": "اللوحة تكلمني إذا أعطيتها وقتًا. مطوية جاهزة للطباعة على ورقة A4، ويمكن تعديل نصها وصورها. 6 ريالات.",
 "l": "https://lawwinkids.com/product/matwiya-xartlook",
 "id": "m-xartlook"
+},
+{
+"t": "مطوية علوم للمرحلة المتوسطة عن الخلية من الوجهين",
+"i": "https://cdn.rmz.gg/content-images/eb1a5b9e21f281d4f7138ae2ca1f027e62626f3d6b28ae0143764c05bd2b9e35.jpg",
+"d": "علوم، ورياضيات، ولغتي، وإنجليزي، واجتماعيات، ومهارات. من لوّن كيدز.",
+"l": "https://lawwinkids.com/blog/middle-school-foldables",
+"id": "middle-school-foldables-1"
 },
 {
 "t": "مطوية اليوم الدولي لكبار السن: مناسبات، ابتدائي",
