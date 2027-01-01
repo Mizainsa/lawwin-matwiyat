@@ -1,8 +1,12 @@
-# لوّن كيدز: 3776 صفحة مجانية للأطفال والمدرسة
+# لوّن كيدز: 3864 صفحة مجانية للأطفال والمدرسة
 
 بحوث مدرسية مع أسئلة وأجوبة، وأوراق عمل للحروف والأرقام، ورسومات تلوين للطباعة، وأسماء بخط الرقعة ومعانيها، وتواقيع، وألغاز. كلها مجانية، بلا تسجيل.
 
 **[افتح المكتبة](https://mizainsa.github.io/lawwin-matwiyat/bahth/)** · [متجر لوّن كيدز](https://lawwinkids.com/?utm_source=github)
+
+## [معلومات عن 51 حيواناً للأطفال مع أوراق بحث](https://mizainsa.github.io/lawwin-matwiyat/bahth/hayawanat.html)
+
+
 
 ## [معجم الكلمات للطلاب: جمع ومفرد ومرادف وضد](https://mizainsa.github.io/lawwin-matwiyat/bahth/mojam.html)
 
@@ -10,7 +14,7 @@
 
 ## [كلمات لمهارات لغتي: المدود والهمزات والتاءات](https://mizainsa.github.io/lawwin-matwiyat/bahth/maharat-lughati.html)
 
-
+[كلمات فيها مد بالألف](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-mad-alif.html) · [كلمات فيها مد بالواو](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-mad-waw.html) · [كلمات فيها مد بالياء](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-mad-yaa.html) · [كلمات فيها شدة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-shadda.html) · [كلمات فيها سكون](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-sukoon.html) · [كلمات فيها تنوين ضم](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-tanween-damm.html) · [كلمات فيها تنوين فتح](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-tanween-fath.html) · [كلمات فيها تنوين كسر](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-tanween-kasr.html) · [كلمات فيها لام شمسية](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-lam-shamsiya.html) · [كلمات فيها لام قمرية](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-lam-qamariya.html) · [كلمات تنتهي بتاء مربوطة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-taa-marbuta.html) · [كلمات تنتهي بتاء مفتوحة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-taa-maftuha.html) · [كلمات تنتهي بهاء](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-haa-akhir.html) · [كلمات تنتهي بألف مقصورة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-alif-maqsura.html) · [كلمات تنتهي بألف ممدودة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-alif-mamduda.html) · [كلمات تبدأ بهمزة وصل](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-hamzat-wasl.html) · [كلمات تبدأ بهمزة قطع](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-hamzat-qat.html) · [كلمات فيها همزة متوسطة على ألف](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-hamza-alif.html) · [كلمات فيها همزة متوسطة على واو](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-hamza-waw.html) · [كلمات فيها همزة متوسطة على ياء (نبرة)](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-hamza-nabra.html) · [كلمات فيها همزة متطرفة على السطر](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-hamza-satr.html) · [كلمات فيها همزة متطرفة على ألف أو واو أو ياء](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-hamza-mutatarrifa.html) · [كلمات من ثلاثة أحرف بالفتح](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-thulathiya.html) · [كلمات من أربعة أحرف](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-rubaiya.html) · [كلمات من خمسة أحرف](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-khumasiya.html) · [كلمات بالضاد وكلمات بالظاء](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-daad-wa-zhaa.html) · [كلمات بالذال وكلمات بالزاي](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-thal-wa-zay.html) · [كلمات بالسين وكلمات بالصاد](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-seen-wa-saad.html) · [كلمات بالتاء وكلمات بالطاء](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-taa-wa-ttaa.html) · [جمع المذكر السالم](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-jam-mudhakkar.html)
 
 ## [لعبة إنسان حيوان نبات جماد بلاد: كلمات كل الحروف](https://mizainsa.github.io/lawwin-matwiyat/bahth/insan-hayawan-nabat.html)
 
