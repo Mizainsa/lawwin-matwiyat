@@ -5,6 +5,9 @@ import json,os,sys,datetime as D,math
 from xml.sax.saxutils import escape as X
 H=os.path.dirname(os.path.abspath(__file__))+'/'; now=D.datetime.now(D.timezone.utc)+D.timedelta(hours=3); today=now.date()
 if len(sys.argv)>1: today=D.date.fromisoformat(sys.argv[1])
+if len(sys.argv)<2 and os.environ.get('GITHUB_EVENT_NAME')=='schedule':   # the clock of GitHub is late, so the workflow tries every hour: the first one that runs writes the lists of the day, the others stop here
+    old=open(H+'color.xml').read() if os.path.exists(H+'color.xml') else ''
+    if f'<lastBuildDate>{now:%a, %d %b %Y}' in old: print('done today'); sys.exit(0)
 def write(name,f,out,st):
     it=''
     for d,r,x in reversed(out):
