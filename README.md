@@ -1,8 +1,16 @@
-# لوّن كيدز: 3456 صفحة مجانية للأطفال والمدرسة
+# لوّن كيدز: 3776 صفحة مجانية للأطفال والمدرسة
 
 بحوث مدرسية مع أسئلة وأجوبة، وأوراق عمل للحروف والأرقام، ورسومات تلوين للطباعة، وأسماء بخط الرقعة ومعانيها، وتواقيع، وألغاز. كلها مجانية، بلا تسجيل.
 
 **[افتح المكتبة](https://mizainsa.github.io/lawwin-matwiyat/bahth/)** · [متجر لوّن كيدز](https://lawwinkids.com/?utm_source=github)
+
+## [معجم الكلمات للطلاب: جمع ومفرد ومرادف وضد](https://mizainsa.github.io/lawwin-matwiyat/bahth/mojam.html)
+
+[كلمات وعكسها](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalimat-wa-aksuha.html) · [ضد كلمة اجتمع](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-ijtamaa.html) · [جمع كلمة أسبوع](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-usbu.html) · [ضد كلمة اقترب](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-iqtaraba.html) · [جمع كلمة بحيرة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-buhayra.html) · [جمع كلمة بقرة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-baqara.html) · [جمع كلمة تفاحة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-tuffaha.html) · [جمع كلمة جار](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-jar.html) · [جمع كلمة جملة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-jumla.html) · [جمع كلمة حرف](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-harf.html) · [جمع كلمة حياة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-hayat2.html) · [جمع كلمة دراجة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-darraja.html) · [جمع كلمة رأي](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-ray.html) · [ضد كلمة ساعد](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-saada2.html) · [ضد كلمة سعيد](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-said.html) · [جمع كلمة سؤال](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-sual.html) · [جمع كلمة شمس](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-shams.html) · [جمع كلمة صخرة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-sakhra.html) · [ضد كلمة ضعيف](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-daif2.html) · [ضد كلمة طويل](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-tawil.html) · [جمع كلمة علم](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-ilm.html) · [ضد كلمة غضب](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-ghadab.html) · [ضد كلمة فقير](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-faqir.html) · [ضد كلمة قديم](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-qadim.html) · [جمع كلمة قلم](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-qalam.html) · [ضد كلمة كرم](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-karam.html) · [جمع كلمة ليلة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-layla.html) · [جمع كلمة مستشفى](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-mustashfa.html) · [جمع كلمة ملعقة](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-milaqa.html) · [جمع كلمة نجم](https://mizainsa.github.io/lawwin-matwiyat/bahth/kalima-najm.html)
+
+## [كلمات لمهارات لغتي: المدود والهمزات والتاءات](https://mizainsa.github.io/lawwin-matwiyat/bahth/maharat-lughati.html)
+
+
 
 ## [لعبة إنسان حيوان نبات جماد بلاد: كلمات كل الحروف](https://mizainsa.github.io/lawwin-matwiyat/bahth/insan-hayawan-nabat.html)
 
