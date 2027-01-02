@@ -1,8 +1,12 @@
-# لوّن كيدز: 6588 صفحة مجانية للأطفال والمدرسة
+# لوّن كيدز: 6604 صفحة مجانية للأطفال والمدرسة
 
 بحوث مدرسية مع أسئلة وأجوبة، وأوراق عمل للحروف والأرقام، ورسومات تلوين للطباعة، وأسماء بخط الرقعة ومعانيها، وتواقيع، وألغاز. كلها مجانية، بلا تسجيل.
 
 **[افتح المكتبة](https://mizainsa.github.io/lawwin-matwiyat/bahth/)** · [متجر لوّن كيدز](https://lawwinkids.com/?utm_source=github)
+
+## [أحاديث قصيرة للأطفال من البخاري ومسلم بالتشكيل مع معاني الكلمات ولعبة ولوحات](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-qasira-lilatfal.html)
+
+[أحاديث عن الصدق والأمانة للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alsidq.html) · [أحاديث عن بر الوالدين وصلة الرحم](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alwalidayn.html) · [أحاديث عن طلب العلم وحفظ القرآن](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alilm.html) · [أحاديث عن النظافة والسواك للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alnazafa.html) · [أحاديث عن آداب الطعام والشراب للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-altaam.html) · [أحاديث عن الرفق والرحمة بالحيوان والناس](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alrifq.html) · [أحاديث عن الصدقة وعمل الخير للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alsadaqa.html) · [أحاديث عن الجار والضيف والكلام الطيب](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-aljar.html) · [أحاديث عن الأخوة والتعاون للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alukhuwa.html) · [أحاديث عن السلام وآداب المجلس للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alsalam.html) · [أحاديث عن حسن الخلق وعدم الغضب للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alakhlaq.html) · [أحاديث عن الصلاة والذكر للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alsalah.html) · [أحاديث عن رمضان والصيام للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-ramadan.html) · [أحاديث عن العمل والوقت والنية للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-an-alamal.html) · [40 حديثاً قصيراً للأطفال للحفظ بالتشكيل](https://mizainsa.github.io/lawwin-matwiyat/bahth/arbaoon-hadith-qasir.html)
 
 ## [ألغاز مع الحل والشرح للأطفال والكبار، مع لعبة على الشاشة وبطاقات للطباعة](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-maa-alhal.html)
 
