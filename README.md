@@ -1,8 +1,12 @@
-# لوّن كيدز: 6573 صفحة مجانية للأطفال والمدرسة
+# لوّن كيدز: 6588 صفحة مجانية للأطفال والمدرسة
 
 بحوث مدرسية مع أسئلة وأجوبة، وأوراق عمل للحروف والأرقام، ورسومات تلوين للطباعة، وأسماء بخط الرقعة ومعانيها، وتواقيع، وألغاز. كلها مجانية، بلا تسجيل.
 
 **[افتح المكتبة](https://mizainsa.github.io/lawwin-matwiyat/bahth/)** · [متجر لوّن كيدز](https://lawwinkids.com/?utm_source=github)
+
+## [ألغاز مع الحل والشرح للأطفال والكبار، مع لعبة على الشاشة وبطاقات للطباعة](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-maa-alhal.html)
+
+[ألغاز سهلة للأطفال مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-sahla-lilatfal.html) · [ألغاز عن الحيوانات مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-hayawanat.html) · [ألغاز عن الفواكه والخضار مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-fawakih-khudar.html) · [ألغاز عن المدرسة وأدواتها مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-adawat-almadrasa.html) · [ألغاز عن أشياء في البيت مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-albayt.html) · [ألغاز عن الطبيعة والسماء مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-altabia.html) · [ألغاز عن جسم الإنسان مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-jism-alinsan.html) · [ألغاز رياضيات مع الحل والشرح](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-riyadiyat.html) · [ألغاز ذكاء مع الحل والشرح](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-dhaka.html) · [ألغاز الحروف والكلمات مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-huroof-wa-kalimat.html) · [ألغاز عن المهن مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-mihan.html) · [ألغاز عن الدول والمدن مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-buldan.html) · [ألغاز عن وسائل النقل مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-muwasalat.html) · [ألغاز دينية مع الحل: من النبي؟](https://mizainsa.github.io/lawwin-matwiyat/bahth/alghaz-anbiya.html)
 
 ## [عبارات جاهزة للنسخ مع صانع صور وبطاقات للطباعة: شكر ونجاح ومولود وصباح الخير](https://mizainsa.github.io/lawwin-matwiyat/bahth/ibarat-jahiza.html)
 
