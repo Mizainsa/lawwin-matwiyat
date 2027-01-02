@@ -1,8 +1,12 @@
-# لوّن كيدز: 5933 صفحة مجانية للأطفال والمدرسة
+# لوّن كيدز: 5969 صفحة مجانية للأطفال والمدرسة
 
 بحوث مدرسية مع أسئلة وأجوبة، وأوراق عمل للحروف والأرقام، ورسومات تلوين للطباعة، وأسماء بخط الرقعة ومعانيها، وتواقيع، وألغاز. كلها مجانية، بلا تسجيل.
 
 **[افتح المكتبة](https://mizainsa.github.io/lawwin-matwiyat/bahth/)** · [متجر لوّن كيدز](https://lawwinkids.com/?utm_source=github)
+
+## [زخرفة الأسماء، رموز للنسخ، باركود، سيرة ذاتية](https://mizainsa.github.io/lawwin-matwiyat/bahth/adawat-kitaba.html)
+
+[زخرفة الأسماء بالعربي والإنجليزي، جاهزة للنسخ](https://mizainsa.github.io/lawwin-matwiyat/bahth/zakhrafa-asma.html) · [زخرفة الأسماء بالإنجليزي: خطوط وحروف للنسخ](https://mizainsa.github.io/lawwin-matwiyat/bahth/zakhrafa-injlizi.html) · [كتابة الأسماء بالإنجليزي: 864 اسماً عربياً](https://mizainsa.github.io/lawwin-matwiyat/bahth/asma-bilinjlizi.html) · [رموز القلوب للنسخ: 43 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-qalb.html) · [رموز النجوم للنسخ: 49 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-najma.html) · [رموز الورود للنسخ: 46 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-ward.html) · [رموز التيجان للنسخ: 31 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-tyjan.html) · [رموز الأسهم للنسخ: 72 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-ashum.html) · [أرقام مزخرفة للنسخ: 91 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-arqam.html) · [إطارات وفواصل للنسخ: 54 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-itarat.html) · [رموز الطقس والطبيعة للنسخ: 48 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-tabiaa.html) · [علامة صح وخطأ للنسخ: 45 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-alamat-sah.html) · [رموز الرياضيات للنسخ: 64 رمزاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-riyadiyat.html) · [رموز للنسخ: قلوب ونجوم وورود وأسهم وتيجان](https://mizainsa.github.io/lawwin-matwiyat/bahth/rumuz-zakhrafa.html) · [صانع الباركود المجاني: رابط ونص وواي فاي](https://mizainsa.github.io/lawwin-matwiyat/bahth/sanie-barcode.html) · [سيرة ذاتية جاهزة: اكتبها واطبعها PDF مجاناً](https://mizainsa.github.io/lawwin-matwiyat/bahth/sira-dhatiya.html) · [سيرة ذاتية بالإنجليزي: نموذج جاهز تعبّئه وتطبعه](https://mizainsa.github.io/lawwin-matwiyat/bahth/sira-dhatiya-injlizi.html) · [ترتيب الأسماء أبجدياً أونلاين](https://mizainsa.github.io/lawwin-matwiyat/bahth/tarteeb-abjadi.html) · [حذف التشكيل من النص أونلاين](https://mizainsa.github.io/lawwin-matwiyat/bahth/hadhf-tashkeel.html)
 
 ## [بطاقات تهنئة باسمك: رمضان والعيد والتخرج والمولود ويوم التأسيس](https://mizainsa.github.io/lawwin-matwiyat/bahth/bitaqat-tahnia.html)
 
