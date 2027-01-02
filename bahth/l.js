@@ -1,0 +1,16 @@
+/* word lists: listen, search in the list, quiz */
+(function(){var D=JSON.parse(document.getElementById('dd').textContent),W=D.w,q=function(s){return document.querySelector(s)},R=D.r,F=D.f,STOP=/^(very|said|with|that|something|someone|from|like|the|and|for|you|your|not|who|when|what|this|have|does|then|into|more|most|one|ones|his|her|are|was|has|had|can|will|than|them|they|their|out|off|too|all|but|its|make|made|time|في|من|على|إلى|عن|أو|لا|ما|لك|هو|هي|أن|كل|مع)$/i;
+var tb=q('.lt'),s=q('.fs');if(s)s.addEventListener('input',function(){var v=n(s.value),c=0;[].forEach.call(tb.tBodies[0].rows,function(r){var ok=!v||n(r.textContent).indexOf(v)>-1;r.style.display=ok?'':'none';c+=ok});q('.nf').style.display=c?'none':''});
+function n(t){return t.toLowerCase().replace(/[\u064b-\u0652ـ]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').trim()}
+if(D.say&&window.speechSynthesis)[].forEach.call(document.querySelectorAll('.sy'),function(b){b.hidden=false;b.onclick=function(){var u=new SpeechSynthesisUtterance(b.parentNode.querySelector('span').textContent.replace(/\//g,', '));u.lang='en-US';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}});
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function st(t){return n(t).replace(/[^\p{L}\p{N} ]/gu,' ').split(/\s+/).filter(function(w){return w.length>2&&!STOP.test(w)}).map(function(w){return w.replace(/^(ال|وال|بال)/,'').slice(0,4)})}
+function near(a,b){var A=st(a),B=st(b);return A.some(function(x){return B.indexOf(x)>-1})}
+/* one question: [text, right answer, wrong answers] */
+function make(r){var ans=F==='rev'||F==='t'||F==='g'?0:F==='c'||F==='ac'?2:1,t=D.q.replace('{a}',r[0]).replace('{b}',r[1]).replace('{c}',r[2]||''),w=[],k=F==='rev'?1:ans,i;if(F==='sp')return['',r[0],[r[1]]];if(F==='g'){t=D.q.replace('{g}','"'+(r[2].charAt(0).toUpperCase()+r[2].slice(1)).replace(new RegExp('\\b'+r[0]+'\\b','i'),'____')+'"')}
+ var P=sh(R);for(i=0;i<P.length&&w.length<3;i++){var x=P[i];if(x===r||x[ans]===r[ans]||w.indexOf(x[ans])>-1)continue;if(F!=='t'&&!D.few&&near(x[k],r[k]))continue;if(D.few&&x[ans]===r[ans])continue;if(F==='g'&&x[1]===r[1])continue;w.push(x[ans])}return[t,r[ans],w]}
+var box=q('.qb'),Q,i,ok;function start(){Q=sh(R).slice(0,Math.min(10,R.length)).map(make).filter(function(x){return x[2].length});i=0;ok=0;ask()}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function ask(){box.textContent='';if(i>=Q.length){box.appendChild(el('p','qt',W.end.replace('#',ok).replace('$',Q.length)));var a=el('button','qn',W.again);a.type='button';a.onclick=start;box.appendChild(a);return}
+ var x=Q[i],d=el('div','qo');box.appendChild(el('p','qk',(i+1)+' / '+Q.length));box.appendChild(el('p','qt',x[0]||W.sp));sh([x[1]].concat(x[2])).forEach(function(o){var b=el('button','',o);b.type='button';b.dir='auto';b.onclick=function(){if(d.dataset.d)return;d.dataset.d=1;if(o===x[1])ok++;[].forEach.call(d.children,function(c){c.classList.add(c.textContent===x[1]?'r':c===b?'f':'z')});var m=el('button','qn',i<Q.length-1?W.next:W.res);m.type='button';m.onclick=function(){i++;ask()};box.appendChild(m);m.focus({preventScroll:true})};d.appendChild(b)});box.appendChild(d)}
+if(box&&D.q!==''||F==='sp')start()})();

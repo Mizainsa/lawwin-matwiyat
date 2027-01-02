@@ -1,8 +1,12 @@
-# لوّن كيدز: 6192 صفحة مجانية للأطفال والمدرسة
+# لوّن كيدز: 6249 صفحة مجانية للأطفال والمدرسة
 
 بحوث مدرسية مع أسئلة وأجوبة، وأوراق عمل للحروف والأرقام، ورسومات تلوين للطباعة، وأسماء بخط الرقعة ومعانيها، وتواقيع، وألغاز. كلها مجانية، بلا تسجيل.
 
 **[افتح المكتبة](https://mizainsa.github.io/lawwin-matwiyat/bahth/)** · [متجر لوّن كيدز](https://lawwinkids.com/?utm_source=github)
+
+## [أمثال فصيحة وشعبية مع معناها، وعبارات إنجليزية وأفعال شاذة بالعربي](https://mizainsa.github.io/lawwin-matwiyat/bahth/amthal.html)
+
+[أمثال عربية ومعناها: 40 مثلاً فصيحاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/amthal-arabia.html) · [أمثال شعبية سعودية وخليجية ومعناها](https://mizainsa.github.io/lawwin-matwiyat/bahth/amthal-shaabia.html) · [أمثال عن العمل والصبر والاجتهاد](https://mizainsa.github.io/lawwin-matwiyat/bahth/amthal-alamal-walsabr.html) · [أمثال عن الصداقة والتعاون](https://mizainsa.github.io/lawwin-matwiyat/bahth/amthal-alsadaqa-waltaawun.html) · [أمثال وحكم عن العلم والعقل والكلام](https://mizainsa.github.io/lawwin-matwiyat/bahth/amthal-alilm-walaql.html) · [عبارات اصطلاحية إنجليزية ومعناها بالعربي: 50 عبارة](https://mizainsa.github.io/lawwin-matwiyat/bahth/idioms-english-arabic.html) · [أمثال إنجليزية وما يقابلها بالعربي](https://mizainsa.github.io/lawwin-matwiyat/bahth/english-proverbs-arabic.html) · [الأفعال الشاذة بالإنجليزي مع المعنى: 82 فعلاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/irregular-verbs-arabic.html) · [كلمات إنجليزية متشابهة في النطق: 40 زوجاً](https://mizainsa.github.io/lawwin-matwiyat/bahth/homophones-arabic.html) · [اختصارات الإنجليزية في المحادثات ومعناها: 48 اختصاراً](https://mizainsa.github.io/lawwin-matwiyat/bahth/chat-abbreviations-arabic.html) · [عكس الكلمات بالإنجليزي مع المعنى: 60 كلمة](https://mizainsa.github.io/lawwin-matwiyat/bahth/english-opposites-arabic.html) · [كلمات إنجليزية بدل very: لغة أقوى في الكتابة](https://mizainsa.github.io/lawwin-matwiyat/bahth/instead-of-very-arabic.html) · [الجمع الشاذ في الإنجليزية: 40 اسماً مع المعنى](https://mizainsa.github.io/lawwin-matwiyat/bahth/plural-nouns-arabic.html) · [حروف الجر بالإنجليزي مع المعنى: 40 حرفاً بأمثلة](https://mizainsa.github.io/lawwin-matwiyat/bahth/english-prepositions-arabic.html)
 
 ## [كشوف وجداول فارغة: حضور ودرجات وتحضير درس وجدول أسبوعي ولوحة مكافآت](https://mizainsa.github.io/lawwin-matwiyat/bahth/kushuf-wa-jadawel.html)
 
