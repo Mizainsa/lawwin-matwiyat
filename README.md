@@ -1,8 +1,12 @@
-# لوّن كيدز: 6285 صفحة مجانية للأطفال والمدرسة
+# لوّن كيدز: 6303 صفحة مجانية للأطفال والمدرسة
 
 بحوث مدرسية مع أسئلة وأجوبة، وأوراق عمل للحروف والأرقام، ورسومات تلوين للطباعة، وأسماء بخط الرقعة ومعانيها، وتواقيع، وألغاز. كلها مجانية، بلا تسجيل.
 
 **[افتح المكتبة](https://mizainsa.github.io/lawwin-matwiyat/bahth/)** · [متجر لوّن كيدز](https://lawwinkids.com/?utm_source=github)
+
+## [كل الأوراق والاختبارات مرتبة حسب الصف، مع قائمة مهارات](https://mizainsa.github.io/lawwin-matwiyat/bahth/awraq-hasab-alsaff.html)
+
+[أوراق عمل الروضة والتمهيدي للطباعة](https://mizainsa.github.io/lawwin-matwiyat/bahth/awraq-rawda-wa-tamhidi.html) · [أوراق عمل أول ابتدائي مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/awraq-awwal-ibtidai.html) · [أوراق عمل ثاني ابتدائي مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/awraq-thani-ibtidai.html) · [أوراق عمل ثالث ابتدائي مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/awraq-thalith-ibtidai.html) · [أوراق عمل رابع ابتدائي مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/awraq-rabi-ibtidai.html) · [أوراق عمل خامس ابتدائي مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/awraq-khamis-ibtidai.html) · [أوراق عمل سادس ابتدائي مع الحل](https://mizainsa.github.io/lawwin-matwiyat/bahth/awraq-sadis-ibtidai.html) · [أوراق عمل المتوسط مع الحل: أول وثاني وثالث](https://mizainsa.github.io/lawwin-matwiyat/bahth/awraq-almutawassit.html)
 
 ## [أمثال فصيحة وشعبية مع معناها، وعبارات إنجليزية وأفعال شاذة بالعربي](https://mizainsa.github.io/lawwin-matwiyat/bahth/amthal.html)
 
