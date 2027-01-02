@@ -1,8 +1,12 @@
-# لوّن كيدز: 6604 صفحة مجانية للأطفال والمدرسة
+# لوّن كيدز: 6619 صفحة مجانية للأطفال والمدرسة
 
 بحوث مدرسية مع أسئلة وأجوبة، وأوراق عمل للحروف والأرقام، ورسومات تلوين للطباعة، وأسماء بخط الرقعة ومعانيها، وتواقيع، وألغاز. كلها مجانية، بلا تسجيل.
 
 **[افتح المكتبة](https://mizainsa.github.io/lawwin-matwiyat/bahth/)** · [متجر لوّن كيدز](https://lawwinkids.com/?utm_source=github)
+
+## [هل تعلم؟ معلومات قصيرة للإذاعة المدرسية مع بطاقات وصور](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam.html)
+
+[هل تعلم عن الحيوانات؟ معلومات قصيرة للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-hayawanat.html) · [هل تعلم عن الطيور؟ معلومات قصيرة للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-altuyur.html) · [هل تعلم عن الحشرات؟ معلومات قصيرة للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-alhasharat.html) · [هل تعلم عن البحار والمحيطات؟ معلومات قصيرة](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-albihar.html) · [هل تعلم عن الفضاء والكواكب؟ معلومات للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-alfadaa.html) · [هل تعلم عن جسم الإنسان؟ معلومات للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-jism-alinsan.html) · [هل تعلم عن النبات والأشجار؟ معلومات للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-alnabat.html) · [هل تعلم عن المملكة العربية السعودية؟ معلومات للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-alsaudia.html) · [هل تعلم عن اللغة العربية؟ معلومات قصيرة](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-allugha.html) · [هل تعلم عن القرآن الكريم؟ معلومات للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-alquran.html) · [هل تعلم عن الاختراعات والعلماء؟ معلومات للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-alikhtiraat.html) · [هل تعلم عن الطعام والصحة؟ معلومات للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-alghidaa.html) · [هل تعلم عن الأرض والطقس؟ معلومات للأطفال](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-alard.html) · [هل تعلم عن الأرقام والرياضيات؟ معلومات للطلاب](https://mizainsa.github.io/lawwin-matwiyat/bahth/hal-talam-alriyadiyat.html)
 
 ## [أحاديث قصيرة للأطفال من البخاري ومسلم بالتشكيل مع معاني الكلمات ولعبة ولوحات](https://mizainsa.github.io/lawwin-matwiyat/bahth/ahadith-qasira-lilatfal.html)
 
