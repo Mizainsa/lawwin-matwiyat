@@ -1,7 +1,7 @@
 /* page of a print sheet: choices, typing, print in the real size */
-(function(){var D=JSON.parse(document.getElementById('dd').textContent),W=D.w,B=document.querySelector('.db'),q=function(s){return B.querySelector(s)},o={k:D.k,p:{},letter:D.letter,ar:D.ar,dg:D.dg,land:D.land,lb:D.lb,t:D.t||'',tx:[]},job;
-for(var i in D.p)o.p[i]=D.p[i];
-function lab(){o.lb=o.p.lbi?D.lb2:D.lb}
+(function(){var D=JSON.parse(document.getElementById('dd').textContent),W=D.w,B=document.querySelector('.db'),q=function(s){return B.querySelector(s)},o={k:D.k,p:{},letter:D.letter,ar:D.ar,dg:D.dg,land:D.land,t:D.t||'',tx:[]},job;
+for(var i in D.p)o.p[i]=D.p[i];for(i in D.x)o[i]=D.x[i];
+function lab(){o.lb=D.lbs[o.p.lbi||0]}
 function draw(){lab();return LKT.make(o)}
 function go(){clearTimeout(job);job=setTimeout(function(){if(q('.dt'))o.t=q('.dt').value.trim();if(q('.dx'))o.tx=q('.dx').value.split('\n').map(function(s){return s.trim()});q('.dv').innerHTML=draw().svg},60)}
 function row(name,A,on,f){if(A.length<2)return;A=A.filter(function(a){return on(a[0])}).concat(A.filter(function(a){return!on(a[0])}));var l=document.createElement('label'),b=document.createElement('div');l.textContent=name;b.className='kh';A.forEach(function(a){var e=document.createElement('button');e.type='button';e.textContent=a[1];if(on(a[0]))e.className='on';e.onclick=function(){[].forEach.call(b.children,function(c){c.classList.toggle('on',c===e)});f(a[0]);go()};b.appendChild(e)});q('.do').appendChild(l);q('.do').appendChild(b)}
