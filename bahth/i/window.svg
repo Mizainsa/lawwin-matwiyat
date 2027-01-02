@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<rect x="32" y="30" width="136" height="134" rx="5" fill="#b9783f" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="46" y="44" width="49" height="108" rx="2" fill="#8fd3fe" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="105" y="44" width="49" height="108" rx="2" fill="#8fd3fe" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 24H98Q96 78 50 106Q46 134 54 160H26Q22 90 30 24Z" fill="#ff9ccd" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170 24H102Q104 78 150 106Q154 134 146 160H174Q178 90 170 24Z" fill="#ff9ccd" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36.8 100Q26.5 97.2 25.7 97.1Q24.8 97 23.6 97.3Q22.5 97.5 21.8 98Q21 98.5 20.3 99.4Q19.6 100.4 19.3 101.5Q19 102.6 19.2 103.8Q19.3 105 19.9 106Q20.5 107 21.2 107.5Q21.9 108.1 32.5 111Q43 113.9 43.9 113.9Q44.8 113.9 45.7 113.7Q46.5 113.5 47.2 113Q48 112.5 48.5 111.8Q49.1 111.1 49.5 110Q49.9 109 49.9 107.8Q49.8 106.6 49.3 105.5Q48.9 104.5 48 103.7Q47.1 102.9 36.8 100Z" fill="#ff5a6e" stroke="#23264f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M166.2 111.4Q176.5 108.8 177.6 108.3Q178.6 107.8 179.4 106.9Q180.2 106 180.6 104.9Q180.9 103.8 180.9 102.9Q180.9 102 180.7 101.2Q180.4 100.4 179.7 99.4Q179 98.5 178 97.9Q177 97.3 176.1 97.2Q175.2 97 164.6 99.7Q153.9 102.4 153.1 102.8Q152.4 103.2 151.8 103.9Q151.1 104.5 150.7 105.3Q150.3 106 150.2 106.9Q150 107.8 150.2 108.9Q150.4 110.1 151 111.1Q151.6 112.1 152.6 112.8Q153.5 113.5 154.6 113.7Q155.8 114 166.2 111.4Z" fill="#ff5a6e" stroke="#23264f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="16" y="14" width="168" height="14" rx="7" fill="#ffd43b" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="14" y="160" width="172" height="22" rx="5" fill="#e9c08c" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

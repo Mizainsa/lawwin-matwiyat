@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<circle cx="100" cy="100" r="86" fill="#ffffff" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 70Q101.6 34.8 143 25.5A86 86 0 0 1 186 100Q138 63.4 78 70Z" fill="#ff5a6e" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 70Q138 63.4 186 100A86 86 0 0 1 143 174.5Q131.4 109.2 78 70Z" fill="#ffffff" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 70Q131.4 109.2 143 174.5A86 86 0 0 1 57 174.5Q88.4 126.4 78 70Z" fill="#ffd43b" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 70Q88.4 126.4 57 174.5A86 86 0 0 1 14 100Q52 97.8 78 70Z" fill="#ffffff" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 70Q52 97.8 14 100A86 86 0 0 1 57 25.5Q58.6 52 78 70Z" fill="#4a7dff" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 70Q58.6 52 57 25.5A86 86 0 0 1 143 25.5Q101.6 34.8 78 70Z" fill="#ffffff" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="78" cy="70" r="13" fill="#3ecf8e" stroke="#23264f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
